@@ -6,7 +6,7 @@ RF:
   
 -Listar livros; <-Paulo Sérgio  
 -Listar capítulos; <- Paulo Sérgio  
--API <-Paulo Sérgio  
+-API; <-Paulo Sérgio  
   
 -Editar usuário; <-Jão  
 -Editar livro; <-Jão  
