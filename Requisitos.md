@@ -14,6 +14,6 @@ RF:
 -Editar capítulo; <- Andrei  
 -Exibir capítulo; <- Andrei  
   
--Gerar pdf do livro; <- Nolasco  
+-~Gerar pdf do livro; <- Nolasco~  
 -Buscar capítulo; <- Nolasco  
 -Ler documentos externos; <- Nolasco  
